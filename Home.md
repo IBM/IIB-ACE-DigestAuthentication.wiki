@@ -40,8 +40,6 @@ server responds with the details to create authorisation.
 6. Request is successfully authorised.
 7. Application saves authorisation header or cookies in cache for
 next http request and respond with success.
-8. User sends request to application.
-9. Application sends request with cached data to server seeking
-authorisation.
-10. Server authorises users.
-11. Success response sent back to user.
+8. User sends next request to IIB application on cloud.
+9. Application synchronise request and cache before seeking server authorisation.
+10. Request sent to server, server authorises user and success response sent back to user.
