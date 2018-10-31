@@ -27,7 +27,7 @@ service locally as well as on IBM cloud. We will be using the inbuilt cache
 mechanism of IBM integration bus to show how the performance can be
 enhanced.
 
-![](https://github.com/ibm/iib-ace-digestauthentication/blog/master/images/flow.jpg)
+![](https://github.com/IBM/IIB-ACE-DigestAuthentication/blob/master/images/flow.jpg)
 
 Flow
 
